@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width" />
-    <title>My Portfolio</title>
+    <title>Mein Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="./assets/icon.png" type="image/icon type">
   </head>
@@ -13,10 +13,11 @@
       <div class="header-name">Georgi Totev</div>
       <div>
         <ul class="header-navigation">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">Über mich</a></li>
+          <li><a href="#experience">Erfahrung</a></li>
+          <li><a href="#zertifikate">Zertifikate</a></li>
+          <li><a href="#projects">Projekte</a></li>
+          <li><a href="#contact">Kontakt</a></li>
         </ul>
       </div>
     </nav>
@@ -29,10 +30,11 @@
           <span></span>
         </div>
         <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+          <li><a href="#about" onclick="toggleMenu()">Über mich</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Erfahrung</a></li>
+          <li><a href="#zertifikate" onclick="toggleMenu()">Zertifikate</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projekte</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Kontakt</a></li>
         </div>
       </div>
     </nav>
@@ -41,33 +43,27 @@
         <img class="profile-pic" src="./assets/georgitotev_bubble.jpg"/>
       </div>
       <div class="section__text">
-        <h1 class="hello">Hello, I'm</h1>
+        <h1 class="hello">Hallo, ich bin</h1>
         <h1 class="title">Georgi Totev</h1>
-        <h1 class="hello2">Full Stack Developer</h1>
+        <h1 class="hello2">Full-Stack-Entwickler</h1>
         <div class="btn-container">
           <button
             class="btn btn-color"
             onclick="window.open('./assets/cv.pdf')"
           >
-            Download CV
+            Lebenslauf herunterladen
           </button>
           <button 
             class="btn btn-color" onclick="location.href='./#contact'">
-            Contact Info
+            Kontakt aufnehmen
           </button>
         </div>
         <div id="socials-container">
           <img
             src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
+            alt="Mein LinkedIn-Profil"
             class="icon"
             onclick="location.href='https://www.linkedin.com/in/georgitotev-inf/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/GeorgiTotev'"
           />
         </div>
       </div>
@@ -75,18 +71,18 @@
     </section>
     <img
     src="./assets/arrow.png"
-    alt="Arrow icon"
+    alt="Pfeil-Symbol"
     class="icon arrow1"
     onclick="location.href='./#about'"
   />
     <section id="about">
-      <p align="center">Get To Know More</p>
-      <h1 class="title">About Me</h1>
+      <p align="center">Mehr über mich erfahren</p>
+      <h1 class="title">Über mich</h1>
       <div class="section-container">
         <div class="profile-pic-container2">
           <img
             src="./assets/about-pic.png"
-            alt="Profile picture"
+            alt="Profilbild"
             class="about-pic"
           />
         </div>
@@ -95,346 +91,452 @@
             <div class="details-container">
               <img
                 src="./assets/experience.png"
-                alt="Experience icon"
+                alt="Erfahrungs-Symbol"
                 class="icon2"
               />
-              <h2>Experience</h2>
-              <p class="p_experience">3+ years <br />Java and Camunda Development</p>
+              <h2>Erfahrung</h2>
+              <p class="p_experience">4+ Jahre <br />Java- und Camunda-Entwicklung</p>
             </div>
             <div class="details-container">
               <img
                 src="./assets/mortarboard.png"
-                alt="Education icon"
+                alt="Ausbildungs-Symbol"
                 class="icon2"
               />
-              <h2>Education</h2>
-              <p class="p_experience">B.Sc. Computer Science at the Technical University Darmstadt</p>
+              <h2>Ausbildung</h2>
+              <p class="p_experience">B.Sc. Informatik an der Technischen Universität Darmstadt</p>
             </div>
           </div>
           <div class="text-container">
             <p  class="p_experience">
-              I am a 25-year-old Computer Science graduate specializing in Java, Camunda, and automation tasks using Python. 
-              My expertise lies in developing efficient solutions for complex workflows and automating business processes.
-            </br></br>Beyond the technical world, I have a passion for high-adrenaline activities and enjoy pushing my physical and mental limits. 
-              I also love athletics, staying active and competitive in various sports. When I'm not coding or being active, I immerse myself in exploring new technologies and gadgets, always on the lookout for innovations that can simplify and enhance everyday life.
+              Ich bin ein 26-jähriger Informatik-Absolvent mit Schwerpunkt auf Java, Camunda und Automatisierung mit Python.
+              Meine Expertise liegt in der Entwicklung effizienter Lösungen für komplexe Workflows und der Automatisierung von Geschäftsprozessen.
+            </br></br>Abseits der Technik liebe ich adrenalingeladene Aktivitäten und stelle mich gerne körperlichen und geistigen Herausforderungen.
+              Sport und Wettkampf sind mir wichtig – ich bleibe aktiv und engagiere mich in verschiedenen Disziplinen. Wenn ich nicht programmiere oder sportlich unterwegs bin, entdecke ich neue Technologien und Gadgets und suche nach Innovationen, die den Alltag vereinfachen und bereichern.
             </p>
           </div>
         </div>
       </div>
       <img
         src="./assets/arrow.png"
-        alt="Arrow icon"
+        alt="Pfeil-Symbol"
         class="icon arrow"
         onclick="location.href='./#experience'"
       />
     </section>
     <section id="experience">
-      <p align="center">Explore My</p>
-      <h1 class="title">Experience</h1>
+      <p align="center">Entdecke meine</p>
+      <h1 class="title">Erfahrung</h1>
       <div align="center" class="experience-details-container">
         <div class="about-containers">
           <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
+            <h2 class="experience-sub-title">Frontend-Entwicklung</h2>
             <div class="article-container">
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>HTML</h3>
-                  <p>Fundamental</p>
+                  <p>Grundkenntnisse</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>CSS</h3>
-                  <p>Fundamental</p>
+                  <p>Grundkenntnisse</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>Angular</h3>
-                  <p>Fundamental</p>
+                  <p>Grundkenntnisse</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>React</h3>
-                  <p>Fundamental</p>
+                  <p>Grundkenntnisse</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>TypeScript</h3>
-                  <p>Fundamental</p>
+                  <p>Grundkenntnisse</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>Material UI</h3>
-                  <p>Intermediate</p>
+                  <p>Fortgeschritten</p>
                 </div>
               </article>
             </div>
           </div>
           <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
+            <h2 class="experience-sub-title">Backend-Entwicklung</h2>
             <div class="article-container">
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
+                  class="icon"
+                />
+                <div>
+                  <h3>Mulesoft</h3>
+                  <p>Fortgeschritten</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>SQL</h3>
-                  <p>Intermediate</p>
+                  <p>Fortgeschritten</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>Java</h3>
-                  <p>Intermediate</p>
+                  <p>Fortgeschritten</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>Spring Boot</h3>
-                  <p>Intermediate</p>
+                  <p>Fortgeschritten</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>Git</h3>
-                  <p>Intermediate</p>
+                  <p>Fortgeschritten</p>
                 </div>
               </article>
               <article>
                 <img
                   src="./assets/checkmark.png"
-                  alt="Experience icon"
+                  alt="Erfahrungs-Symbol"
                   class="icon"
                 />
                 <div>
                   <h3>Azure</h3>
-                  <p>Fundamental</p>
+                  <p>Grundkenntnisse</p>
                 </div>
               </article>
+              
             </div>
           </div>
           
         </div>
         <div class="details-container">
-          <h2 class="experience-sub-title">Automation and Logical Development in Business Processes</h2>
+          <h2 class="experience-sub-title">Automatisierung und logische Entwicklung in Geschäftsprozessen</h2>
           <div class="article-container">
             <article>
               <img
                 src="./assets/checkmark.png"
-                alt="Experience icon"
+                alt="Erfahrungs-Symbol"
                 class="icon"
               />
               <div>
                 <h3>DMN</h3>
-                <p>Intermediate</p>
+                <p>Fortgeschritten</p>
               </div>
             </article>
             <article>
               <img
                 src="./assets/checkmark.png"
-                alt="Experience icon"
+                alt="Erfahrungs-Symbol"
                 class="icon"
               />
               <div>
                 <h3>BPMN</h3>
-                <p>Intermediate</p>
+                <p>Fortgeschritten</p>
               </div>
             </article>
             <article>
               <img
                 src="./assets/checkmark.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <div>
-                <h3>Drools</h3>
-                <p>Fundamental</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Experience icon"
+                alt="Erfahrungs-Symbol"
                 class="icon"
               />
               <div>
                 <h3>Python</h3>
-                <p>Intermediate</p>
+                <p>Fortgeschritten</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="details-container">
+          <h2 class="experience-sub-title">Schulungen</h2>
+          <div class="article-container">
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Erfahrungs-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Selbstmanagement</h3>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Erfahrungs-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Präsentation und Visualisierung</h3>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Erfahrungs-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Feedback &amp; Gesprächsführung</h3>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Erfahrungs-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Kommunikationstraining</h3>
               </div>
             </article>
           </div>
         </div>
       </div>
-      <!--
       <img
         src="./assets/arrow.png"
-        alt="Arrow icon"
+        alt="Pfeil-Symbol"
+        class="icon arrow"
+        onclick="location.href='./#zertifikate'"
+      />
+    </section>
+
+    <section id="zertifikate">
+      <p align="center">Meine</p>
+      <h1 class="title">Zertifikate</h1>
+      <div align="center" class="experience-details-container">
+        <div class="details-container">
+          <div class="article-container certificate-container">
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Zertifikat-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Azure Fundamentals</h3>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Zertifikat-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Certificate in Advanced English (CAE)</h3>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Zertifikat-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>MuleSoft Certified Developer</h3>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Zertifikat-Symbol"
+                class="icon"
+              />
+              <div>
+                <h3>Spring Framework from Udemy</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Pfeil-Symbol"
         class="icon arrow"
         onclick="location.href='./#projects'"
       />
     </section>
-    
+
     <section id="projects">
-      <p align="center">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      </br>
-      <h2 align="center"> Coming soon...</h2></br></br>
-      <div align="center", class="timer">
-        <script class="14072e644958a38391567d1946adccee" src="https://w1.promofeatures.com/js/timer/14072e644958a38391567d1946adccee.js?v=1729620086"></script>
-      </div>
-      
-      
+      <p align="center">Meine neuesten</p>
+      <h1 class="title">Projekte</h1>
       <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color project-btn"
-                onclick="location.href='https://github.com/GeorgiTotev'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color project-btn"
-                onclick="location.href='https://github.com/GeorgiTotev'"
-              >
-                Live Demo
-              </button>
-            </div>
+        <div class="details-container color-container project-card">
+          <p class="project-category">Industry Education</p>
+          <h2 class="experience-sub-title project-title">
+            Parking Mobile App (spaceXchange)
+          </h2>
+          <p class="project-role">Full-Stack Developer</p>
+          <p class="project-description">
+            Im Rahmen eines Praktikums an einer technischen Universität
+            sollte eine mobile Anwendung erstellt werden. Die Motivation hinter
+            spaceXchange ist es, die Herausforderungen und Ineffizienzen, die
+            mit traditionellen Parkmethoden verbunden sind, anzugehen. Das Ziel
+            war es, das Parkerlebnis durch die Entwicklung einer Anwendung für
+            die Vermietung von privaten Parkplätzen zu revolutionieren.
+          </p>
+          <div class="project-stack">
+            <p><strong>Frontend:</strong> Flutter (Java), Google Maps API</p>
+            <p><strong>Backend:</strong> OneSignal, Firebase, PayPal</p>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color project-btn"
-                onclick="location.href='https://github.com/GeorgiTotev'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color project-btn"
-                onclick="location.href='https://github.com/GeorgiTotev'"
-              >
-                Live Demo
-              </button>
-            </div>
+          <ul class="project-highlights">
+            <li>Frontend komplett entwickelt</li>
+            <li>PayPal und Google Maps integriert</li>
+            <li>Firebase und OneSignal aufgesetzt</li>
+          </ul>
+          <div class="project-skills">
+            <span>Android</span>
+            <span>Android Development Tools</span>
+            <span>Android Java</span>
+            <span>Android SDK</span>
+            <span>Android Studio</span>
+            <span>Flutter</span>
+            <span>Google Firebase</span>
+            <span>Google Maps API</span>
+            <span>iOS</span>
+            <span>Java</span>
+            <span>Mobile Development</span>
+            <span>Zuhören können</span>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color project-btn"
-                onclick="location.href='https://github.com/GeorgiTotev'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color project-btn"
-                onclick="location.href='https://github.com/GeorgiTotev'"
-              >
-                Live Demo
-              </button>
-            </div>
+        </div>
+        <div class="details-container color-container project-card">
+          <p class="project-category">Industry Education</p>
+          <h2 class="experience-sub-title project-title">
+            Webanwendung für digitaler Entscheidungsfindungsprozessen
+          </h2>
+          <p class="project-role">Frontend und Dokumentation</p>
+          <p class="project-description">
+            Im Rahmen eines Praktikums an einer technischen Universität
+            sollte eine Webanwendung erstellt werden. Die Webanwendung zur
+            Visualisierung dezentralisierter Entscheidungsprozesse dient zur
+            Visualisierung von Datenmengen und Entscheidungsprozesse in der
+            Retrospektive verstehen beziehungsweise nachvollziehen zu können.
+          </p>
+          <div class="project-stack">
+            <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
+            <p><strong>Backend:</strong> Java</p>
+          </div>
+          <ul class="project-highlights">
+            <li>Frontend-Visualisierung von Daten</li>
+            <li>Graphische Darstellung der Daten</li>
+            <li>Dokumentation des Projekts</li>
+          </ul>
+          <div class="project-skills">
+            <span>Algorithms &amp; Data Structures</span>
+            <span>Bildung</span>
+            <span>Browser technologies</span>
+            <span>Certificate in Advanced English (CAE)</span>
+            <span>CSS</span>
+            <span>Data Modeling</span>
+            <span>Deutsch</span>
+            <span>Fundamental OO Concepts</span>
+            <span>HTML</span>
+            <span>Kommunikationsfähigkeit</span>
+            <span>OO Analysis &amp; Design</span>
+            <span>OO Design Patterns</span>
+            <span>Performance</span>
+            <span>Test &amp; Quality Assurance</span>
+            <span>Programming &amp; Team Development</span>
+            <span>React</span>
+            <span>Relationale Datenbanken</span>
+            <span>Server technologies</span>
+            <span>SQL</span>
+            <span>Testing methodologies and procedures</span>
+            <span>Web technologies foundation &amp; concepts</span>
+            <span>XML</span>
           </div>
         </div>
       </div>
-      -->
       <img
         src="./assets/arrow.png"
-        alt="Arrow icon"
+        alt="Pfeil-Symbol"
         class="icon arrow"
         onclick="location.href='./#contact'"
       />
     </section>
+
     <section id="contact">
-      <p align="center">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
+      <p align="center">Kontakt aufnehmen</p>
+      <h1 class="title">Kontakt</h1>
       <div class="contact-info-upper-container">
         <div class="contact-info-container">
           <img
             src="./assets/email.png"
-            alt="Email icon"
+            alt="E-Mail-Symbol"
             class="icon contact-icon email-icon"
           />
-          <p><a href="mailto:examplemail@gmail.com">totev.georgi99@gmail.com</a></p>
+          <p><a href="mailto:totev41@gmail.com">totev41@gmail.com</a></p>
         </div>
         <div class="contact-info-container">
           <img
             src="./assets/linkedin.png"
-            alt="LinkedIn icon"
+            alt="LinkedIn-Symbol"
             class="icon contact-icon"
           />
           <p><a href="https://www.linkedin.com/in/georgitotev-inf/">LinkedIn</a></p>
@@ -446,14 +548,14 @@
       <nav>
         <div class="header-navigation-container">
           <ul class="footer-navigation">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about">Über mich</a></li>
+            <li><a href="#experience">Erfahrung</a></li>
+            <li><a href="#zertifikate">Zertifikate</a></li>
+            <li><a href="#projects">Projekte</a></li>
+            <li><a href="#contact">Kontakt</a></li>
           </ul>
         </div>
       </nav>
-      <p>Copyright &#169; 2024 Georgi Totev. All Rights Reserved.</p>
     </footer>
     <script src="script.js"></script>
   </body>

@@ -383,6 +383,21 @@ article .icon {
   cursor: default;
 }
 
+/* CERTIFICATES SECTION */
+
+#zertifikate {
+  position: relative;
+}
+
+.certificate-container article {
+  width: 14rem;
+}
+
+.certificate-container article h3 {
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
 /* PROJECTS SECTION */
 
 #projects {
@@ -409,6 +424,61 @@ article .icon {
   color: black;
   border-color: rgb(163, 163, 163);
 }
+
+.project-card {
+  max-width: 52rem;
+  margin: 0 auto 2rem;
+  padding: 2rem;
+  text-align: left;
+}
+
+.project-org {
+  font-weight: 600;
+  color: rgb(53, 53, 53);
+  margin-bottom: 0.25rem;
+}
+
+.project-category {
+  color: rgb(120, 120, 120);
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-role {
+  font-weight: 500;
+  color: rgb(85, 85, 85);
+  margin-bottom: 1rem;
+}
+
+.project-description {
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.project-stack p {
+  margin-bottom: 0.35rem;
+}
+
+.project-highlights {
+  margin: 1rem 0 1.25rem 1.25rem;
+  line-height: 1.6;
+}
+
+.project-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.project-skills span {
+  background: rgb(240, 240, 240);
+  border: 1px solid rgb(200, 200, 200);
+  border-radius: 1rem;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  color: rgb(53, 53, 53);
+}
+
 .countdown_container{
   display: flex;
 }
