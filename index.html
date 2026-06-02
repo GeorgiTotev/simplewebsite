@@ -3,560 +3,247 @@
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width" />
-    <title>Mein Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Georgi Totev | IT-Consultant & Softwareentwickler</title>
+    <meta
+      name="description"
+      content="IT-Consultant und Softwareentwickler mit Erfahrung in API-Management, Systemintegration und Prozessdigitalisierung. Fokus auf MuleSoft, Java, Spring Boot, REST APIs und Camunda Platform."
+    />
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" href="./assets/icon.png" type="image/icon type">
+    <link rel="icon" href="./assets/icon.png" type="image/png" />
   </head>
   <body>
-    <nav id="header-navigation">
-      <div class="header-name">Georgi Totev</div>
-      <div>
-        <ul class="header-navigation">
-          <li><a href="#about">Über mich</a></li>
-          <li><a href="#experience">Erfahrung</a></li>
-          <li><a href="#zertifikate">Zertifikate</a></li>
-          <li><a href="#projects">Projekte</a></li>
-          <li><a href="#contact">Kontakt</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="header-name">Georgi Totev</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">Über mich</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Erfahrung</a></li>
-          <li><a href="#zertifikate" onclick="toggleMenu()">Zertifikate</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projekte</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Kontakt</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="profile-pic-container">
-        <img class="profile-pic" src="./assets/georgitotev_bubble.jpg"/>
-      </div>
-      <div class="section__text">
-        <h1 class="hello">Hallo, ich bin</h1>
-        <h1 class="title">Georgi Totev</h1>
-        <h1 class="hello2">Full-Stack-Entwickler</h1>
-        <div class="btn-container">
-          <button
-            class="btn btn-color"
-            onclick="window.open('./assets/cv.pdf')"
-          >
-            Lebenslauf herunterladen
-          </button>
-          <button 
-            class="btn btn-color" onclick="location.href='./#contact'">
-            Kontakt aufnehmen
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="Mein LinkedIn-Profil"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/georgitotev-inf/'"
-          />
-        </div>
-      </div>
-
-    </section>
-    <img
-    src="./assets/arrow.png"
-    alt="Pfeil-Symbol"
-    class="icon arrow1"
-    onclick="location.href='./#about'"
-  />
-    <section id="about">
-      <p align="center">Mehr über mich erfahren</p>
-      <h1 class="title">Über mich</h1>
-      <div class="section-container">
-        <div class="profile-pic-container2">
-          <img
-            src="./assets/about-pic.png"
-            alt="Profilbild"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Erfahrungs-Symbol"
-                class="icon2"
-              />
-              <h2>Erfahrung</h2>
-              <p class="p_experience">4+ Jahre <br />Java- und Camunda-Entwicklung</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/mortarboard.png"
-                alt="Ausbildungs-Symbol"
-                class="icon2"
-              />
-              <h2>Ausbildung</h2>
-              <p class="p_experience">B.Sc. Informatik an der Technischen Universität Darmstadt</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p  class="p_experience">
-              Ich bin ein 26-jähriger Informatik-Absolvent mit Schwerpunkt auf Java, Camunda und Automatisierung mit Python.
-              Meine Expertise liegt in der Entwicklung effizienter Lösungen für komplexe Workflows und der Automatisierung von Geschäftsprozessen.
-            </br></br>Abseits der Technik liebe ich adrenalingeladene Aktivitäten und stelle mich gerne körperlichen und geistigen Herausforderungen.
-              Sport und Wettkampf sind mir wichtig – ich bleibe aktiv und engagiere mich in verschiedenen Disziplinen. Wenn ich nicht programmiere oder sportlich unterwegs bin, entdecke ich neue Technologien und Gadgets und suche nach Innovationen, die den Alltag vereinfachen und bereichern.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Pfeil-Symbol"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p align="center">Entdecke meine</p>
-      <h1 class="title">Erfahrung</h1>
-      <div align="center" class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend-Entwicklung</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Grundkenntnisse</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Grundkenntnisse</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Angular</h3>
-                  <p>Grundkenntnisse</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>React</h3>
-                  <p>Grundkenntnisse</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>TypeScript</h3>
-                  <p>Grundkenntnisse</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Material UI</h3>
-                  <p>Fortgeschritten</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend-Entwicklung</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Mulesoft</h3>
-                  <p>Fortgeschritten</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-                  <p>Fortgeschritten</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Java</h3>
-                  <p>Fortgeschritten</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Spring Boot</h3>
-                  <p>Fortgeschritten</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Fortgeschritten</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Erfahrungs-Symbol"
-                  class="icon"
-                />
-                <div>
-                  <h3>Azure</h3>
-                  <p>Grundkenntnisse</p>
-                </div>
-              </article>
-              
-            </div>
-          </div>
-          
-        </div>
-        <div class="details-container">
-          <h2 class="experience-sub-title">Automatisierung und logische Entwicklung in Geschäftsprozessen</h2>
-          <div class="article-container">
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>DMN</h3>
-                <p>Fortgeschritten</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>BPMN</h3>
-                <p>Fortgeschritten</p>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Python</h3>
-                <p>Fortgeschritten</p>
-              </div>
-            </article>
-          </div>
-        </div>
-        <div class="details-container">
-          <h2 class="experience-sub-title">Schulungen</h2>
-          <div class="article-container">
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Selbstmanagement</h3>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Präsentation und Visualisierung</h3>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Feedback &amp; Gesprächsführung</h3>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Erfahrungs-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Kommunikationstraining</h3>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Pfeil-Symbol"
-        class="icon arrow"
-        onclick="location.href='./#zertifikate'"
-      />
-    </section>
-
-    <section id="zertifikate">
-      <p align="center">Meine</p>
-      <h1 class="title">Zertifikate</h1>
-      <div align="center" class="experience-details-container">
-        <div class="details-container">
-          <div class="article-container certificate-container">
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Zertifikat-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Azure Fundamentals</h3>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Zertifikat-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Certificate in Advanced English (CAE)</h3>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Zertifikat-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>MuleSoft Certified Developer</h3>
-              </div>
-            </article>
-            <article>
-              <img
-                src="./assets/checkmark.png"
-                alt="Zertifikat-Symbol"
-                class="icon"
-              />
-              <div>
-                <h3>Spring Framework from Udemy</h3>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Pfeil-Symbol"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-
-    <section id="projects">
-      <p align="center">Meine neuesten</p>
-      <h1 class="title">Projekte</h1>
-      <div class="experience-details-container">
-        <div class="details-container color-container project-card">
-          <p class="project-category">Industry Education</p>
-          <h2 class="experience-sub-title project-title">
-            Parking Mobile App (spaceXchange)
-          </h2>
-          <p class="project-role">Full-Stack Developer</p>
-          <p class="project-description">
-            Im Rahmen eines Praktikums an einer technischen Universität
-            sollte eine mobile Anwendung erstellt werden. Die Motivation hinter
-            spaceXchange ist es, die Herausforderungen und Ineffizienzen, die
-            mit traditionellen Parkmethoden verbunden sind, anzugehen. Das Ziel
-            war es, das Parkerlebnis durch die Entwicklung einer Anwendung für
-            die Vermietung von privaten Parkplätzen zu revolutionieren.
-          </p>
-          <div class="project-stack">
-            <p><strong>Frontend:</strong> Flutter (Java), Google Maps API</p>
-            <p><strong>Backend:</strong> OneSignal, Firebase, PayPal</p>
-          </div>
-          <ul class="project-highlights">
-            <li>Frontend komplett entwickelt</li>
-            <li>PayPal und Google Maps integriert</li>
-            <li>Firebase und OneSignal aufgesetzt</li>
-          </ul>
-          <div class="project-skills">
-            <span>Android</span>
-            <span>Android Development Tools</span>
-            <span>Android Java</span>
-            <span>Android SDK</span>
-            <span>Android Studio</span>
-            <span>Flutter</span>
-            <span>Google Firebase</span>
-            <span>Google Maps API</span>
-            <span>iOS</span>
-            <span>Java</span>
-            <span>Mobile Development</span>
-            <span>Zuhören können</span>
-          </div>
-        </div>
-        <div class="details-container color-container project-card">
-          <p class="project-category">Industry Education</p>
-          <h2 class="experience-sub-title project-title">
-            Webanwendung für digitaler Entscheidungsfindungsprozessen
-          </h2>
-          <p class="project-role">Frontend und Dokumentation</p>
-          <p class="project-description">
-            Im Rahmen eines Praktikums an einer technischen Universität
-            sollte eine Webanwendung erstellt werden. Die Webanwendung zur
-            Visualisierung dezentralisierter Entscheidungsprozesse dient zur
-            Visualisierung von Datenmengen und Entscheidungsprozesse in der
-            Retrospektive verstehen beziehungsweise nachvollziehen zu können.
-          </p>
-          <div class="project-stack">
-            <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
-            <p><strong>Backend:</strong> Java</p>
-          </div>
-          <ul class="project-highlights">
-            <li>Frontend-Visualisierung von Daten</li>
-            <li>Graphische Darstellung der Daten</li>
-            <li>Dokumentation des Projekts</li>
-          </ul>
-          <div class="project-skills">
-            <span>Algorithms &amp; Data Structures</span>
-            <span>Bildung</span>
-            <span>Browser technologies</span>
-            <span>Certificate in Advanced English (CAE)</span>
-            <span>CSS</span>
-            <span>Data Modeling</span>
-            <span>Deutsch</span>
-            <span>Fundamental OO Concepts</span>
-            <span>HTML</span>
-            <span>Kommunikationsfähigkeit</span>
-            <span>OO Analysis &amp; Design</span>
-            <span>OO Design Patterns</span>
-            <span>Performance</span>
-            <span>Test &amp; Quality Assurance</span>
-            <span>Programming &amp; Team Development</span>
-            <span>React</span>
-            <span>Relationale Datenbanken</span>
-            <span>Server technologies</span>
-            <span>SQL</span>
-            <span>Testing methodologies and procedures</span>
-            <span>Web technologies foundation &amp; concepts</span>
-            <span>XML</span>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Pfeil-Symbol"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-
-    <section id="contact">
-      <p align="center">Kontakt aufnehmen</p>
-      <h1 class="title">Kontakt</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="E-Mail-Symbol"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:totev41@gmail.com">totev41@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn-Symbol"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/georgitotev-inf/">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <nav>
-        <div class="header-navigation-container">
-          <ul class="footer-navigation">
-            <li><a href="#about">Über mich</a></li>
-            <li><a href="#experience">Erfahrung</a></li>
-            <li><a href="#zertifikate">Zertifikate</a></li>
-            <li><a href="#projects">Projekte</a></li>
-            <li><a href="#contact">Kontakt</a></li>
-          </ul>
-        </div>
+    <header class="site-header">
+      <div class="header-brand">Georgi Totev</div>
+      <nav class="site-nav">
+        <a href="#about">Über mich</a>
+        <a href="#experience">Beruflicher Werdegang</a>
+        <a href="#ausbildung">Akademischer Werdegang</a>
+        <a href="#zertifikate">Zertifikate</a>
+        <a href="#skills">Fähigkeiten</a>
+        <a href="#contact">Kontakt</a>
       </nav>
+      <a class="btn btn-primary" href="./assets/cv.pdf" download>
+        CV herunterladen
+      </a>
+    </header>
+
+    <main>
+      <section id="profile" class="section hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow">IT-Consultant und Softwareentwickler</p>
+          <h1>Georgi Totev</h1>
+          <p class="hero-intro">
+            IT-Consultant und Softwareentwickler mit Erfahrung in API-Management,
+            Systemintegration und Prozessdigitalisierung. Fokus auf MuleSoft,
+            Java, Spring Boot, REST APIs und Camunda Platform sowie praktische
+            Erfahrung in Web-, Mobile- und E-Learning-Lösungen.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./assets/cv.pdf" download>
+              Lebenslauf herunterladen
+            </a>
+            <a class="btn btn-secondary" href="#contact">
+              Kontakt aufnehmen
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-card">
+              <strong>MuleSoft &amp; Java</strong>
+              <span>API-Management &amp; Integrationslösungen</span>
+            </div>
+            <div class="highlight-card">
+              <strong>Spring Boot</strong>
+              <span>REST APIs und Prozessautomatisierung</span>
+            </div>
+            <div class="highlight-card">
+              <strong>Camunda &amp; Grafana</strong>
+              <span>Prozessüberwachung und Performance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img class="profile-pic" src="./assets/portrait.jpeg" alt="Profilbild Georgi Totev" />
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-header">
+          <h2>Über mich</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Kurzprofil</h3>
+            <p>
+              IT-Consultant und Softwareentwickler mit Erfahrung in API-Management,
+              Systemintegration und Prozessdigitalisierung. Ich arbeite analytisch
+              und teamorientiert, um stabile und wartbare Lösungen für komplexe
+              Geschäftsprozesse zu liefern.
+            </p>
+            <ul>
+              <li>Entwicklung und Betrieb von Integrationslösungen</li>
+              <li>Datenmodellierung und Systemintegration verteilter Systeme</li>
+              <li>Prozessautomatisierung mit Camunda BPMN und DMN</li>
+              <li>Testing, Monitoring und Qualitätssicherung</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-header">
+          <h2>Beruflicher Werdegang</h2>
+        </div>
+
+        <div class="experience-grid">
+          <div class="experience-card">
+            <h3>nterra integration GmbH</h3>
+            <p><strong>Consultant Software-/ Prozessentwicklung</strong></p>
+            <p class="project-role">03/2022 – Present • Griesheim, Deutschland</p>
+            <ul>
+              <li>Entwicklung und Betrieb von API- und Integrationslösungen mit MuleSoft, Java, Spring Boot und REST APIs.</li>
+              <li>Systemintegration, Datenmodellierung und Anbindung verteilter Unternehmenssysteme.</li>
+              <li>Anforderungsanalyse, Prozessautomatisierung und technische Konzeption mit Camunda BPM und DMN.</li>
+              <li>Monitoring, Fehleranalyse und Performance-Optimierung mit Grafana.</li>
+              <li>CI/CD-Pipelines, Deployment- und Release-Prozesse mit Jenkins.</li>
+              <li>Testing, Qualitätssicherung und Support produktiver Anwendungen und Schnittstellen.</li>
+            </ul>
+          </div>
+          <div class="experience-card">
+            <h3>Technische Universität Darmstadt</h3>
+            <p><strong>Wissenschaftliche Hilfskraft</strong></p>
+            <p class="project-role">12/2020 – 02/2022 • Darmstadt, Deutschland</p>
+            <ul>
+              <li>Organisation und technische Betreuung von Online-Prüfungen.</li>
+              <li>Erstellung und Verwaltung von Moodle-Kursen sowie digitalen Lerninhalten und Video-Tutorials.</li>
+              <li>Durchführung technischer Schulungen und Workshops für Professoren, Assistenten und Mitarbeitende.</li>
+            </ul>
+          </div>
+          <div class="experience-card">
+            <h3>Decathlon Deutschland</h3>
+            <p><strong>Sport Player</strong></p>
+            <p class="project-role">02/2020 – 11/2020 • Dreieich, Deutschland</p>
+            <ul>
+              <li>Unterstützung bei Verwaltung und Organisation des Unternehmensinventars.</li>
+              <li>Sicherstellung strukturierter interner Abläufe.</li>
+              <li>Aufbau und Pflege professioneller Kundenbeziehungen durch kommunikative Betreuung.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="ausbildung" class="section">
+        <div class="section-header">
+          <h2>Akademischer Werdegang</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-category">Technische Universität Darmstadt</p>
+            <h3>Informatik, Bachelor of Science – BS</h3>
+            <p class="project-role">10/2018 – 05/2024 • Darmstadt, Deutschland</p>
+            <p class="project-description">
+              Abschluss in Informatik mit praktischer Erfahrung in Softwareentwicklung,
+              Prozessautomatisierung und Systemintegration.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <p class="project-category">Berufsgymnasium für Telekommunikationen</p>
+            <h3>System Programming, Abitur</h3>
+            <p class="project-role">09/2014 – 06/2018 • Sofia, Bulgarien</p>
+            <p class="project-description">
+              Ausrichtung auf Systemprogrammierung und Telekommunikation mit Fokus auf technische Lösungen.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="zertifikate" class="section">
+        <div class="section-header">
+          <h2>Zertifikate</h2>
+        </div>
+
+        <div class="certificate-grid">
+          <article class="certificate-card">
+            <strong>Salesforce MuleSoft Certified Developer (2026)</strong>
+          </article>
+          <article class="certificate-card">
+            <strong>Microsoft Certified: Azure Fundamentals (2024)</strong>
+          </article>
+          <article class="certificate-card">
+            <strong>DSH-Prüfung – Technische Universität Darmstadt (2018)</strong>
+          </article>
+          <article class="certificate-card">
+            <strong>Advanced Certificate in English (CAE) (2016)</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-header">
+          <h2>Fähigkeiten</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Technologien</h3>
+            <div class="skill-list">
+              <span>Mulesoft</span>
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Azure</span>
+              <span>Jenkins</span>
+              <span>Camunda</span>
+              <span>Grafana</span>
+              <span>Cursor</span>
+              <span>Anforderungsanalyse</span>
+              <span>Testing</span>
+              <span>SQL</span>
+              <span>Datenmodellierung</span>
+              <span>API Management</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Sprachen</h3>
+            <div class="skill-list">
+              <span>Deutsch — Fließend</span>
+              <span>Englisch — Fließend</span>
+              <span>Bulgarisch — Muttersprachlich</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section-header">
+          <h2>Kontakt</h2>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:totev41@gmail.com">
+            <img src="./assets/email.png" alt="E-Mail-Symbol" />
+            <span>totev41@gmail.com</span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://www.linkedin.com/in/georgitotev-inf/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src="./assets/linkedin.png" alt="LinkedIn-Symbol" />
+            <span>linkedin.com/in/georgitotev-inf</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Georgi Totev | Lebenslauf-orientiertes Portfolio</p>
     </footer>
-    <script src="script.js"></script>
+
   </body>
 </html>
