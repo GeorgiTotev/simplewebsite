@@ -2,43 +2,94 @@
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
     <title>Georgi Totev | IT-Consultant & Softwareentwickler</title>
     <meta
       name="description"
       content="IT-Consultant und Softwareentwickler mit Erfahrung in API-Management, Systemintegration und Prozessdigitalisierung. Fokus auf MuleSoft, Java, Spring Boot, REST APIs und Camunda Platform."
     />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="canonical" href="https://georgitotev.com/" />
+    <link rel="alternate" hreflang="de" href="https://georgitotev.com/" />
+    <link rel="alternate" hreflang="en" href="https://georgitotev.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://georgitotev.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Georgi Totev" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://georgitotev.com/" />
+    <meta property="og:title" content="Georgi Totev | IT-Consultant & Softwareentwickler" />
+    <meta
+      property="og:description"
+      content="API-Management, Systemintegration und Prozessdigitalisierung mit MuleSoft, Java, Spring Boot und Camunda."
+    />
+    <meta property="og:image" content="https://georgitotev.com/assets/portrait.jpeg" />
+    <meta property="og:image:alt" content="Profilbild Georgi Totev" />
+    <meta name="twitter:card" content="summary" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Georgi Totev",
+        "url": "https://georgitotev.com/",
+        "image": "https://georgitotev.com/assets/portrait.jpeg",
+        "jobTitle": "IT-Consultant und Softwareentwickler",
+        "worksFor": { "@type": "Organization", "name": "nterra integration GmbH" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Technische Universität Darmstadt" },
+        "knowsAbout": ["MuleSoft", "API-Management", "Java", "Spring Boot", "REST APIs", "Camunda", "Systemintegration", "Prozessautomatisierung"],
+        "knowsLanguage": ["de", "en", "bg"],
+        "sameAs": ["https://www.linkedin.com/in/georgitotev-inf/"]
+      }
+    </script>
+
+    <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="./assets/icon.png" type="image/png" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
     <header class="site-header">
       <a class="header-brand" href="#profile">Georgi Totev</a>
-      <nav class="site-nav">
+      <nav class="site-nav" aria-label="Hauptnavigation">
         <a href="#about">Über mich</a>
-        <a href="#experience">Beruflicher Werdegang</a>
-        <a href="#ausbildung">Akademischer Werdegang</a>
+        <a href="#experience">Berufserfahrung</a>
+        <a href="#ausbildung">Ausbildung</a>
         <a href="#zertifikate">Zertifikate</a>
         <a href="#skills">Fähigkeiten</a>
         <a href="#contact">Kontakt</a>
       </nav>
-      <a class="btn btn-primary" href="./assets/cv.pdf" download data-hover="Ein Klick näher zum perfekten Match">
-        <span>CV herunterladen</span>
-      </a>
+      <div class="header-actions">
+        <div class="lang-switch" aria-label="Sprache">
+          <a href="./" lang="de" hreflang="de" aria-current="true">DE</a>
+          <span aria-hidden="true">|</span>
+          <a href="./en/" lang="en" hreflang="en">EN</a>
+        </div>
+        <a class="btn btn-primary" href="./assets/cv.pdf" download data-hover="Ein Klick näher zum perfekten Match">
+          <span>Lebenslauf herunterladen</span>
+        </a>
+      </div>
     </header>
 
-    <main>
+    <main id="main">
       <section id="profile" class="section hero-section">
         <div class="hero-copy">
           <p class="eyebrow">IT-Consultant und Softwareentwickler</p>
           <h1>Georgi Totev</h1>
           <p class="hero-intro">
-            IT-Consultant und Softwareentwickler mit Erfahrung in API-Management,
-            Systemintegration und Prozessdigitalisierung. Fokus auf MuleSoft,
-            Java, Spring Boot, REST APIs und Camunda Platform sowie praktische
-            Erfahrung in Web-, Mobile- und E-Learning-Lösungen.
+            Ich verbinde Unternehmenssysteme über stabile APIs und automatisiere
+            Geschäftsprozesse. Schwerpunkte: API-Management und Systemintegration
+            mit MuleSoft, Java, Spring Boot und REST APIs sowie Prozessdigitalisierung
+            mit der Camunda Platform – ergänzt durch praktische Erfahrung in Web-,
+            Mobile- und E-Learning-Lösungen.
           </p>
+          <!--
+            TODO (optional): Verfügbarkeit / Suchstatus ergänzen, z. B.
+            <p class="hero-intro">Aktuell offen für ... ab ...</p>
+          -->
           <div class="hero-actions">
             <a class="btn btn-primary" href="./assets/cv.pdf" download data-hover="Ein Klick näher zum&#10;perfekten Match">
               <span>Lebenslauf herunterladen</span>
@@ -58,14 +109,23 @@
               <span>REST APIs und Automatisierung von Prozessen</span>
             </div>
             <div class="highlight-card">
-              <strong> Jenkins &amp; Grafana</strong>
+              <strong>Jenkins &amp; Grafana</strong>
               <span>Prozessüberwachung und Performance</span>
             </div>
           </div>
         </div>
 
         <div class="hero-image">
-          <img class="profile-pic" src="./assets/portrait.jpeg" alt="Profilbild Georgi Totev" />
+          <img
+            class="profile-pic"
+            src="./assets/portrait-640.jpeg"
+            srcset="./assets/portrait-640.jpeg 640w, ./assets/portrait.jpeg 1486w"
+            sizes="(max-width: 960px) 100vw, 40vw"
+            alt="Profilbild Georgi Totev"
+            width="640"
+            height="882"
+            fetchpriority="high"
+          />
         </div>
       </section>
 
@@ -78,10 +138,8 @@
           <div class="about-card">
             <h3>Kurzprofil</h3>
             <p>
-              IT-Consultant und Softwareentwickler mit Erfahrung in API-Management,
-              Systemintegration und Prozessdigitalisierung. Ich arbeite analytisch
-              und teamorientiert, um stabile und wartbare Lösungen für komplexe
-              Geschäftsprozesse zu liefern.
+              Ich arbeite analytisch und teamorientiert, um stabile und wartbare
+              Lösungen für komplexe Geschäftsprozesse zu liefern.
             </p>
             <ul>
               <li>Entwicklung und Betrieb von Integrationslösungen</li>
@@ -93,6 +151,34 @@
         </div>
       </section>
 
+      <!--
+        TODO: Projekte / Referenzen (größter Hebel für die Seite).
+        Kommentar entfernen, Platzhalter durch echte (anonymisierte) Fakten ersetzen
+        und in der Navigation einen Link <a href="#projects">Projekte</a> ergänzen.
+
+      <section id="projects" class="section">
+        <div class="section-header">
+          <h2>Projekte</h2>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <p class="project-category">BRANCHE / KUNDE (anonymisiert)</p>
+            <h3>PROJEKTTITEL</h3>
+            <p class="project-role">Meine Rolle • Zeitraum</p>
+            <p class="project-description">
+              Ausgangslage: Welches Problem sollte gelöst werden?
+            </p>
+            <ul>
+              <li>Vorgehen / Lösung: ...</li>
+              <li>Technologien: MuleSoft, Java, ...</li>
+              <li>Ergebnis (wenn möglich mit Zahl): ...</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      -->
+
       <section id="experience" class="section">
         <div class="section-header">
           <h2>Beruflicher Werdegang</h2>
@@ -102,7 +188,7 @@
           <div class="experience-card">
             <h3>nterra integration GmbH</h3>
             <p><strong>Consultant Software-/ Prozessentwicklung</strong></p>
-            <p class="project-role">03/2022 – Present • Griesheim, Deutschland</p>
+            <p class="project-role">03/2022 – heute • Darmstadt, Deutschland</p>
             <ul>
               <li>Entwicklung und Betrieb von API- und Integrationslösungen mit MuleSoft, Java, Spring Boot und REST APIs.</li>
               <li>Systemintegration, Datenmodellierung und Anbindung verteilter Unternehmenssysteme.</li>
@@ -122,15 +208,10 @@
               <li>Durchführung technischer Schulungen und Workshops für Professoren, Assistenten und Mitarbeitende.</li>
             </ul>
           </div>
-          <div class="experience-card">
+          <div class="experience-card is-minor">
             <h3>Decathlon Deutschland</h3>
             <p><strong>Sport Player</strong></p>
-            <p class="project-role">02/2020 – 11/2020 • Dreieich, Deutschland</p>
-            <ul>
-              <li>Unterstützung bei Verwaltung und Organisation des Unternehmensinventars.</li>
-              <li>Sicherstellung strukturierter interner Abläufe.</li>
-              <li>Aufbau und Pflege professioneller Kundenbeziehungen durch kommunikative Betreuung.</li>
-            </ul>
+            <p class="project-role">02/2020 – 11/2020 • Dreieich, Deutschland — Kundenberatung und Inventarverwaltung</p>
           </div>
         </div>
       </section>
@@ -169,16 +250,20 @@
 
         <div class="certificate-grid">
           <article class="certificate-card">
-            <strong>Salesforce MuleSoft Certified Developer (2026)</strong>
+            <div>
+              <strong>Salesforce MuleSoft Certified Developer (2026)</strong>
+              <!-- TODO: Prüfungs-/Verifizierungslink ergänzen und Kommentar entfernen:
+              <a class="cert-link" href="VERIFIZIERUNGS-URL" target="_blank" rel="noopener noreferrer">Zertifikat prüfen</a>
+              -->
+            </div>
           </article>
           <article class="certificate-card">
-            <strong>Microsoft Certified: Azure Fundamentals (2024)</strong>
-          </article>
-          <article class="certificate-card">
-            <strong>DSH-Prüfung – Technische Universität Darmstadt (2018)</strong>
-          </article>
-          <article class="certificate-card">
-            <strong>Advanced Certificate in English (CAE) (2016)</strong>
+            <div>
+              <strong>Microsoft Certified: Azure Fundamentals (2024)</strong>
+              <!-- TODO: Verifizierungslink (Microsoft Learn) ergänzen:
+              <a class="cert-link" href="VERIFIZIERUNGS-URL" target="_blank" rel="noopener noreferrer">Zertifikat prüfen</a>
+              -->
+            </div>
           </article>
         </div>
       </section>
@@ -191,27 +276,59 @@
         <div class="project-grid">
           <article class="project-card">
             <h3>Technologien</h3>
-            <div class="skill-list">
-              <span>Mulesoft</span>
-              <span>Java</span>
-              <span>Spring Boot</span>
-              <span>Azure</span>
-              <span>Jenkins</span>
-              <span>Camunda</span>
-              <span>Grafana</span>
-              <span>Cursor</span>
-              <span>Anforderungsanalyse</span>
-              <span>Testing</span>
-              <span>SQL</span>
-              <span>Datenmodellierung</span>
-              <span>API Management</span>
+
+            <div class="skill-group">
+              <h4>Integration &amp; APIs</h4>
+              <div class="skill-list">
+                <span>MuleSoft</span>
+                <span>API Management</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Entwicklung &amp; Daten</h4>
+              <div class="skill-list">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>SQL</span>
+                <span>Datenmodellierung</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Prozessautomatisierung</h4>
+              <div class="skill-list">
+                <span>Camunda</span>
+                <span>BPMN</span>
+                <span>DMN</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>DevOps, Monitoring &amp; Cloud</h4>
+              <div class="skill-list">
+                <span>Jenkins</span>
+                <span>Grafana</span>
+                <span>Azure</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Arbeitsweise</h4>
+              <div class="skill-list">
+                <span>Anforderungsanalyse</span>
+                <span>Testing</span>
+                <span>KI-gestützte Entwicklung (Cursor)</span>
+              </div>
             </div>
           </article>
+
           <article class="project-card">
             <h3>Sprachen</h3>
             <div class="skill-list">
-              <span>Deutsch — Fließend</span>
-              <span>Englisch — Fließend</span>
+              <span>Deutsch — Fließend (DSH, TU Darmstadt, 2018)</span>
+              <span>Englisch — Fließend (CAE, 2016)</span>
               <span>Bulgarisch — Muttersprachlich</span>
             </div>
           </article>
@@ -223,18 +340,20 @@
           <h2>Kontakt</h2>
         </div>
 
+        <!-- TODO (optional): Kurzer Einladungssatz und Region, z. B. "Rhein-Main" -->
+        <!-- TODO (optional): Eigene Domain-Adresse (z. B. hello@georgitotev.com) statt Gmail, GitHub-Link ergänzen -->
         <div class="contact-grid">
           <a class="contact-card" href="mailto:totev41@gmail.com">
-            <img src="./assets/email.png" alt="E-Mail-Symbol" />
+            <img src="./assets/email.png" alt="" width="45" height="45" />
             <span>totev41@gmail.com</span>
           </a>
           <a
             class="contact-card"
             href="https://www.linkedin.com/in/georgitotev-inf/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
-            <img src="./assets/linkedin.png" alt="LinkedIn-Symbol" />
+            <img src="./assets/linkedin.png" alt="" width="38" height="38" />
             <span>linkedin.com/in/georgitotev-inf</span>
           </a>
         </div>
@@ -242,6 +361,10 @@
     </main>
 
     <footer class="site-footer">
+      <nav aria-label="Rechtliches">
+        <a href="./impressum.html">Impressum</a>
+        <a href="./datenschutz.html">Datenschutz</a>
+      </nav>
       <p>© 2026 Georgi Totev</p>
     </footer>
 
