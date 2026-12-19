@@ -28,7 +28,7 @@
   --bg: #f5f7fb;
   --surface: #ffffff;
   --text: #111827;
-  --muted: #6b7280;
+  --muted: #4b5563;
   --border: #d1d5db;
   --accent: #2563eb;
   --accent-soft: #e0efff;
@@ -199,10 +199,6 @@ button {
   margin: 0 auto;
   padding: 4.5rem 0;
   scroll-margin-top: 120px;
-}
-
-.section-alt {
-  background: #eef4ff;
 }
 
 .section-header p {
@@ -396,11 +392,6 @@ button {
   margin-left: 1rem;
 }
 
-.about-image-card {
-  display: grid;
-  place-items: center;
-}
-
 .experience-grid {
   grid-template-columns: 1fr;
 }
@@ -476,12 +467,7 @@ button {
   text-decoration: underline;
 }
 
-.legal-page .todo {
-  background: #fff4c2;
-  color: #5c4500;
-  padding: 0 0.3rem;
-  border-radius: 4px;
-}
+
 
 .skill-list span,
 .contact-card span {
@@ -539,13 +525,6 @@ button {
 .contact-card img {
   width: 2.4rem;
   height: 2.4rem;
-}
-
-/* Make mail icon slightly larger to match LinkedIn icon */
-.contact-grid a[href^="mailto"] img {
-  width: 2.8rem;
-  height: 2.8rem;
-  align-content: center;
 }
 
 /* Ensure the mail icon appears as large as the LinkedIn icon */

@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
     <title>Georgi Totev | IT Consultant & Software Developer</title>
     <meta
       name="description"
@@ -117,10 +118,12 @@
         <div class="hero-image">
           <img
             class="profile-pic"
-            src="../assets/portrait.jpeg"
+            src="../assets/portrait-640.jpeg"
+            srcset="../assets/portrait-640.jpeg 640w, ../assets/portrait.jpeg 1486w"
+            sizes="(max-width: 960px) 100vw, 40vw"
             alt="Portrait of Georgi Totev"
-            width="1486"
-            height="2048"
+            width="640"
+            height="882"
             fetchpriority="high"
           />
         </div>
